@@ -1,0 +1,6 @@
+with-expecter: true
+packages:
+  github.com/USERNAME/REPONAME/internal/app/...:
+    config:
+      inpackage: true
+      mockname: "Mock{{.InterfaceName}}"
